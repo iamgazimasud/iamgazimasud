@@ -25,7 +25,7 @@ Bangladeshi developer based in Seoul, studying at Daejin University. I came into
 | Product | What it is | Stack / Platform |
 |---|---|---|
 | **[Pixuvo](https://pixuvo.online)** | Browser arcade — 7 free games, no installs, no ads, with library and leaderboard | Next.js · Vercel · Android |
-| **[Dhaka Metro](https://dhaka-metro.vercel.app)** | Route planner and network map for Dhaka's metro rail | Web · Android |
+| **[MetroPoth](https://metropoth.com)** | Dhaka Metro Rail app: route search, fares, next trains, card balance ([open data](https://github.com/iamgazimasud/dhaka-metro-open-data)) | Web · Android · iOS |
 | **[Seoul Sip](https://www.seoulsip.online)** | Daily Korea newsletter — 5,000+ subscribers, grown from zero | beehiiv |
 | **[Unravel Korea](https://unravelkorea.com)** | South Korea travel blog — 200+ personally visited spots | Web · SEO |
 | **[Mama's Dairy](https://mamas-dairy-1--mdmasud20555.replit.app)** | Baby memory journal | Web app |
